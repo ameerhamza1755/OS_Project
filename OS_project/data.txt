@@ -1,0 +1,2 @@
+hassan|hassan1|/Users/ameerhamza/Documents/Xcode data/sem 4/OS_project/image1.jpg|1543,1148 1830,1116 1662,1068
+Hamza|Hamza1|/Users/ameerhamza/Documents/Xcode data/sem 4/OS_project/image2.jpg|245,220 350,205 287,189
